@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ByteBakehouse Inc's Cantina</title>
+<meta name="description" content="Francesco aka Chicco: creative builder, developer and songwriter from Bari, Italy. Walk around the room, read the TV, play the guitars.">
+<meta name="theme-color" content="#120c10">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23b3231c'/><text x='16' y='23' font-family='monospace' font-weight='700' font-size='19' text-anchor='middle' fill='%23fff4e4'>B</text></svg>">
+</head>
+<body>
+<canvas id="room" tabindex="0" aria-label="A 3D bedroom at night with a TV, a laptop and three guitars. Use the buttons below to move around it."></canvas>
+
+<div id="loader" role="status"><span class="tape">Finding the light switch</span></div>
+
+<section id="tv" class="panel" role="dialog" aria-label="TV" hidden>
+  <div class="tabs" role="tablist" aria-label="TV channels">
+    <button role="tab" id="tab-about" aria-controls="view-about" aria-selected="true">About me</button>
+    <button role="tab" id="tab-music" aria-controls="view-music" aria-selected="false" tabindex="-1">Music</button>
+    <button role="tab" id="tab-links" aria-controls="view-links" aria-selected="false" tabindex="-1">Links</button>
+  </div>
+  <div class="view about" id="view-about" role="tabpanel" aria-labelledby="tab-about">
+    <pre class="scroll json" tabindex="0" aria-label="About me, as JSON"></pre>
+    <button class="prettify" aria-label="Turn the JSON into plain English"><span aria-hidden="true">→</span></button>
+    <div class="scroll story" tabindex="0" aria-live="polite"><p class="hint">That's me as JSON. Press the arrow for the readable version.</p></div>
+  </div>
+  <div class="view music" id="view-music" role="tabpanel" aria-labelledby="tab-music" hidden>
+    <div id="spotify"></div>
+    <p class="status" role="status">Loading the Spotify player</p>
+  </div>
+  <div class="view links" id="view-links" role="tabpanel" aria-labelledby="tab-links" hidden></div>
+</section>
+
+<section id="term" class="panel" role="dialog" aria-label="Laptop terminal" hidden>
+  <div class="scroll out" tabindex="0" aria-live="polite"></div>
+  <form><label for="cmd" aria-hidden="true">&gt;</label><input id="cmd" aria-label="Type a command" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"></form>
+  <div class="quick" aria-label="Common commands"></div>
+</section>
+
+<div id="cursor" class="tape" aria-hidden="true"></div>
+<p id="hint" class="hintbar gone"></p>
+
+<div id="chords" role="group" aria-label="Chords" hidden></div>
+<nav id="hud" aria-label="Places in the room"></nav>
+<div id="tools" role="group" aria-label="Room controls">
+  <button class="tape" id="led"></button>
+  <button class="tape" id="sound" aria-pressed="true"></button>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
