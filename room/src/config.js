@@ -10,11 +10,10 @@ export const LINKS = [
 export const SPOTIFY_URI = 'spotify:artist:74cOFM745sSsoZ8wGC3rQw';
 
 // Guitar finishes, matched to photos of the real ones. Every colour here can be changed.
-//  brand is the logo painted on the headstock.
 export const GUITARS = {
-  tele: { name: 'Fender Telecaster', finish: '#137db0', guard: '#ebe7d3', ply: '#1b1a1c', board: '#6a3f26', neck: '#b8813f' },
-  lp: { name: 'Epiphone Les Paul Studio', brand: 'Epiphone', finish: '#0a0909', grain: '#40352a', guard: '#e4dcc4', board: '#58331f', neck: '#141213' },
-  es335: { name: 'Gibson ES-335', brand: 'Gibson', finish: '#17384a', stripe: '#08090b', knobs: '#b4652b', board: '#3a2116', capo: '#1478ad' },
+  tele: { name: 'Fender Telecaster', finish: '#2c8adf', flake: '#7accf8', shade: '#0d4582', guard: '#f3ecd4', ply: '#17161a', board: '#7d5339', dots: '#f0e4c6', neck: '#94683c' },
+  lp: { name: 'Epiphone Les Paul Studio', finish: '#070607', grain: '#3f3021', guard: '#ece3bd', pearl: '#cfc090', board: '#5f422d', inlay: '#dfe2dc', neck: '#121113', head: '#1f252c', cover: '#dcdccb' },
+  es335: { name: 'Gibson ES-335', finish: '#22384e', stripe: '#060608', pin: '#4d5d74', knobs: '#9c5c2a', skirt: '#cfa06a', board: '#3f2616', binding: '#e2d3a8', inlay: '#c9c0a4', head: '#231e1b', edge: '#a89f8a', inside: '#2b2d30' },
 };
 
 export const LEDS = {
