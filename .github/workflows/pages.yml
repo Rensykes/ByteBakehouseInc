@@ -1,6 +1,6 @@
-# Publishes the site to GitHub Pages:
-#   /       the hand-written site at the repo root, copied as is
-#   /room/  the three.js room, built from room/
+# Publishes the site to GitHub Pages (version 2):
+#   /       the three.js room, built from room/ (the homepage)
+#   /v1/    the hand-written site of version 1 at the repo root, copied as is
 # Needs Settings > Pages > Source set to "GitHub Actions".
 # The custom domain is kept in that same settings page.
 name: Pages
@@ -32,9 +32,10 @@ jobs:
           npm run build
       - name: Assemble the site
         run: |
-          mkdir _site
-          cp -R index.html CNAME assets icns _site/
-          cp -R room/dist _site/room
+          mkdir -p _site/v1
+          cp -R index.html assets icns _site/v1/
+          cp -R room/dist/. _site/
+          cp CNAME _site/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
