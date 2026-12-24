@@ -35,6 +35,7 @@ jobs:
           mkdir -p _site/v1
           cp -R index.html assets icns _site/v1/
           cp -R room/dist/. _site/
+          cp -R muzician _site/muzician
           cp CNAME _site/
       - uses: actions/upload-pages-artifact@v5
         with:
